@@ -82,4 +82,76 @@ public void SomeRandomFunction()
         // use rig
     }
 }
+```
 
+## ServerUtility
+
+### GetRegionCode
+
+Returns the current PhotonNetwork server's region code as a `string`
+
+### GetRegionName
+
+Returns the current PhotonNetwork servers region name as a `string` by the servers region code.
+
+## XRUtility
+
+### IsXRSubsystemActive
+
+Returns a `bool` of if the user is playing in VR.
+
+## ZoneUtility
+
+### ZoneManagement
+
+Returns the `ZoneManagement` instance
+
+### Zones
+
+Returns a `ZoneData[]` of all zones.
+
+Equivalent of `ZoneUtility.ZoneManagement.zones`
+
+### InputUtility
+
+Tracks controller input states and can retrieve `InputDevice`'s for controllers.
+
+**Properties**
+
+**Controllers:**
+- `LeftController` - Left hand `InputDevice`
+- `RightController` - Right hand `InputDevice`
+
+**Analog Inputs:**
+- `LeftGrip` / `RightGrip` - Grip button values (0-1)
+- `LeftTrigger` / `RightTrigger` - Index trigger values (0-1)
+- `LeftStickAxis` / `RightStickAxis` - Stick position as `Vector2`
+
+**Button Inputs:**
+- `LeftPrimary` / `RightPrimary` - Primary button state
+- `LeftSecondary` / `RightSecondary` - Secondary button state
+- `LeftStickClick` / `RightStickClick` - Stick click state
+
+**Examples**
+
+Check grip input:
+
+```csharp
+if (InputUtility.LeftGrip.GetValue() > 0.5f)
+{
+    // left grip is held
+}
+```
+
+Check button press:
+```csharp
+if (InputUtility.RightPrimary.GetValue())
+{
+    // right primary button just pressed
+}
+```
+
+Get stick position:
+```csharp
+Vector2 stickPos = InputUtility.LeftStickAxis.GetValue();
+```
