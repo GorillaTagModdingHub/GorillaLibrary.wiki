@@ -29,6 +29,7 @@ Async approach:
 
 ```csharp
 GetAccountInfoResult accountInfo = await PlayerUtility.GetAccountInfo(userId, maxCacheTime: 5.0);
+```
 
 ## RigUtility
 
