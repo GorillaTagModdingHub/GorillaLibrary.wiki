@@ -112,7 +112,7 @@ Returns a `ZoneData[]` of all zones.
 
 Equivalent of `ZoneUtility.ZoneManagement.zones`
 
-### InputUtility
+## InputUtility
 
 Tracks controller input states and can retrieve `InputDevice`'s for controllers.
 
